@@ -1,0 +1,662 @@
+{
+  "qwen3_cross/wikitext": {
+    "n": 320,
+    "training_positions": 960,
+    "mean_tv": {
+      "Raw": 0.36684741023116774,
+      "Global-Temp": 0.3706443035397171,
+      "Cond-Temp": 0.6049643331529672,
+      "Global-Monotone": 0.37443538267848747,
+      "Cond-Monotone": 0.39804007810916786
+    },
+    "Cond-Temp": {
+      "preactivation_train_min": [
+        1.1126244068145752
+      ],
+      "preactivation_train_max": [
+        2.368631362915039
+      ],
+      "train_quantile_01_99": [
+        [
+          1.326900839805603
+        ],
+        [
+          2.208465576171875
+        ]
+      ],
+      "test_slope_zero_counts": [
+        0
+      ],
+      "test_slope_zero_fractions": [
+        0.0
+      ],
+      "outside_training_range": [
+        188
+      ],
+      "excess_tv_over_raw": 0.23811692292179948,
+      "with_zero_slope": {
+        "positions": 0,
+        "mean_excess_tv": null,
+        "contribution_to_total_mean": 0.0
+      },
+      "no_zero_slope": {
+        "positions": 320,
+        "mean_excess_tv": 0.23811692292179948,
+        "contribution_to_total_mean": 0.23811692292179948
+      },
+      "outside_training_range_without_underflow": {
+        "positions": 188,
+        "mean_excess_tv": 0.4069749811277824,
+        "contribution_to_total_mean": 0.23909780141257214
+      },
+      "inside_training_range_without_underflow": {
+        "positions": 132,
+        "mean_excess_tv": -0.00237788725035801,
+        "contribution_to_total_mean": -0.0009808784907726791
+      }
+    },
+    "Cond-Monotone": {
+      "preactivation_train_min": [
+        -0.74020916223526,
+        1.4131590127944946
+      ],
+      "preactivation_train_max": [
+        2.235988140106201,
+        22.235700607299805
+      ],
+      "train_quantile_01_99": [
+        [
+          0.4658077657222748,
+          1.5515414476394653
+        ],
+        [
+          1.8559653759002686,
+          8.935235977172852
+        ]
+      ],
+      "test_slope_zero_counts": [
+        0,
+        0
+      ],
+      "test_slope_zero_fractions": [
+        0.0,
+        0.0
+      ],
+      "outside_training_range": [
+        191,
+        180
+      ],
+      "excess_tv_over_raw": 0.031192667878000135,
+      "with_zero_slope": {
+        "positions": 0,
+        "mean_excess_tv": null,
+        "contribution_to_total_mean": 0.0
+      },
+      "no_zero_slope": {
+        "positions": 320,
+        "mean_excess_tv": 0.031192667878000135,
+        "contribution_to_total_mean": 0.031192667878000135
+      },
+      "outside_training_range_without_underflow": {
+        "positions": 191,
+        "mean_excess_tv": 0.05171374547848702,
+        "contribution_to_total_mean": 0.030866641832471942
+      },
+      "inside_training_range_without_underflow": {
+        "positions": 129,
+        "mean_excess_tv": 0.0008087467796048262,
+        "contribution_to_total_mean": 0.00032602604552819556
+      }
+    }
+  },
+  "qwen3_cross/gsm8k": {
+    "n": 320,
+    "training_positions": 960,
+    "mean_tv": {
+      "Raw": 0.13859350510242002,
+      "Global-Temp": 0.13078849324915773,
+      "Cond-Temp": 0.12906092663736965,
+      "Global-Monotone": 0.1306353767189867,
+      "Cond-Monotone": 0.12906232144813606
+    },
+    "Cond-Temp": {
+      "preactivation_train_min": [
+        0.6789031028747559
+      ],
+      "preactivation_train_max": [
+        1.5014612674713135
+      ],
+      "train_quantile_01_99": [
+        [
+          0.8415691256523132
+        ],
+        [
+          1.484182357788086
+        ]
+      ],
+      "test_slope_zero_counts": [
+        0
+      ],
+      "test_slope_zero_fractions": [
+        0.0
+      ],
+      "outside_training_range": [
+        2
+      ],
+      "excess_tv_over_raw": -0.009532578465050382,
+      "with_zero_slope": {
+        "positions": 0,
+        "mean_excess_tv": null,
+        "contribution_to_total_mean": 0.0
+      },
+      "no_zero_slope": {
+        "positions": 320,
+        "mean_excess_tv": -0.009532578465050382,
+        "contribution_to_total_mean": -0.009532578465050382
+      },
+      "outside_training_range_without_underflow": {
+        "positions": 2,
+        "mean_excess_tv": 0.021571896970272064,
+        "contribution_to_total_mean": 0.0001348243560642004
+      },
+      "inside_training_range_without_underflow": {
+        "positions": 318,
+        "mean_excess_tv": -0.009728204096719076,
+        "contribution_to_total_mean": -0.009667402821114581
+      }
+    },
+    "Cond-Monotone": {
+      "preactivation_train_min": [
+        0.7255144119262695,
+        0.6517643928527832
+      ],
+      "preactivation_train_max": [
+        1.958169937133789,
+        1.4314830303192139
+      ],
+      "train_quantile_01_99": [
+        [
+          0.7665191888809204,
+          0.8140092492103577
+        ],
+        [
+          1.8969954252243042,
+          1.398823618888855
+        ]
+      ],
+      "test_slope_zero_counts": [
+        0,
+        0
+      ],
+      "test_slope_zero_fractions": [
+        0.0,
+        0.0
+      ],
+      "outside_training_range": [
+        1,
+        0
+      ],
+      "excess_tv_over_raw": -0.00953118365428397,
+      "with_zero_slope": {
+        "positions": 0,
+        "mean_excess_tv": null,
+        "contribution_to_total_mean": 0.0
+      },
+      "no_zero_slope": {
+        "positions": 320,
+        "mean_excess_tv": -0.00953118365428397,
+        "contribution_to_total_mean": -0.00953118365428397
+      },
+      "outside_training_range_without_underflow": {
+        "positions": 1,
+        "mean_excess_tv": -5.737931241256433e-09,
+        "contribution_to_total_mean": -1.7931035128926354e-11
+      },
+      "inside_training_range_without_underflow": {
+        "positions": 319,
+        "mean_excess_tv": -0.009561061954962192,
+        "contribution_to_total_mean": -0.009531183636352934
+      }
+    }
+  },
+  "qwen3_cross/mbpp": {
+    "n": 320,
+    "training_positions": 960,
+    "mean_tv": {
+      "Raw": 0.16434932994639678,
+      "Global-Temp": 0.14986163622412846,
+      "Cond-Temp": 0.145823478653116,
+      "Global-Monotone": 0.14947822960095578,
+      "Cond-Monotone": 0.145473218430084
+    },
+    "Cond-Temp": {
+      "preactivation_train_min": [
+        0.7232064008712769
+      ],
+      "preactivation_train_max": [
+        1.3864905834197998
+      ],
+      "train_quantile_01_99": [
+        [
+          0.8591229319572449
+        ],
+        [
+          1.3598628044128418
+        ]
+      ],
+      "test_slope_zero_counts": [
+        0
+      ],
+      "test_slope_zero_fractions": [
+        0.0
+      ],
+      "outside_training_range": [
+        2
+      ],
+      "excess_tv_over_raw": -0.018525851293280778,
+      "with_zero_slope": {
+        "positions": 0,
+        "mean_excess_tv": null,
+        "contribution_to_total_mean": 0.0
+      },
+      "no_zero_slope": {
+        "positions": 320,
+        "mean_excess_tv": -0.018525851293280778,
+        "contribution_to_total_mean": -0.018525851293280778
+      },
+      "outside_training_range_without_underflow": {
+        "positions": 2,
+        "mean_excess_tv": 0.009053006768226624,
+        "contribution_to_total_mean": 5.6581292301416394e-05
+      },
+      "inside_training_range_without_underflow": {
+        "positions": 318,
+        "mean_excess_tv": -0.01869930323077454,
+        "contribution_to_total_mean": -0.018582432585582197
+      }
+    },
+    "Cond-Monotone": {
+      "preactivation_train_min": [
+        0.7250884175300598,
+        0.6885414123535156
+      ],
+      "preactivation_train_max": [
+        1.5238512754440308,
+        1.3604087829589844
+      ],
+      "train_quantile_01_99": [
+        [
+          0.7640975117683411,
+          0.717102587223053
+        ],
+        [
+          1.481281042098999,
+          1.3438297510147095
+        ]
+      ],
+      "test_slope_zero_counts": [
+        0,
+        0
+      ],
+      "test_slope_zero_fractions": [
+        0.0,
+        0.0
+      ],
+      "outside_training_range": [
+        2,
+        2
+      ],
+      "excess_tv_over_raw": -0.018876111516312757,
+      "with_zero_slope": {
+        "positions": 0,
+        "mean_excess_tv": null,
+        "contribution_to_total_mean": 0.0
+      },
+      "no_zero_slope": {
+        "positions": 320,
+        "mean_excess_tv": -0.018876111516312757,
+        "contribution_to_total_mean": -0.018876111516312757
+      },
+      "outside_training_range_without_underflow": {
+        "positions": 2,
+        "mean_excess_tv": 0.010780930519104004,
+        "contribution_to_total_mean": 6.738081574440003e-05
+      },
+      "inside_training_range_without_underflow": {
+        "positions": 318,
+        "mean_excess_tv": -0.019062633793265067,
+        "contribution_to_total_mean": -0.01894349233205716
+      }
+    }
+  },
+  "kivi3/wikitext": {
+    "n": 320,
+    "training_positions": 960,
+    "mean_tv": {
+      "Raw": 0.04158047968933896,
+      "Global-Temp": 0.0415803195274269,
+      "Cond-Temp": 0.6224081654003879,
+      "Global-Monotone": 0.0415803195274269,
+      "Cond-Monotone": 0.21015105665863426
+    },
+    "Cond-Temp": {
+      "preactivation_train_min": [
+        0.5194448232650757
+      ],
+      "preactivation_train_max": [
+        2.1689682006835938
+      ],
+      "train_quantile_01_99": [
+        [
+          0.5334291458129883
+        ],
+        [
+          1.9002087116241455
+        ]
+      ],
+      "test_slope_zero_counts": [
+        43
+      ],
+      "test_slope_zero_fractions": [
+        0.134375
+      ],
+      "outside_training_range": [
+        234
+      ],
+      "excess_tv_over_raw": 0.5808276857110488,
+      "with_zero_slope": {
+        "positions": 43,
+        "mean_excess_tv": 0.9010404495219159,
+        "contribution_to_total_mean": 0.12107731040450745
+      },
+      "no_zero_slope": {
+        "positions": 277,
+        "mean_excess_tv": 0.5311195671411308,
+        "contribution_to_total_mean": 0.4597503753065414
+      },
+      "outside_training_range_without_underflow": {
+        "positions": 191,
+        "mean_excess_tv": 0.7702508677482539,
+        "contribution_to_total_mean": 0.4597434866872391
+      },
+      "inside_training_range_without_underflow": {
+        "positions": 86,
+        "mean_excess_tv": 2.5632071822817233e-05,
+        "contribution_to_total_mean": 6.888619302382131e-06
+      }
+    },
+    "Cond-Monotone": {
+      "preactivation_train_min": [
+        -5.303401470184326,
+        0.5440078377723694
+      ],
+      "preactivation_train_max": [
+        1.4686567783355713,
+        2.3188657760620117
+      ],
+      "train_quantile_01_99": [
+        [
+          0.3867126703262329,
+          0.5465958118438721
+        ],
+        [
+          1.307787537574768,
+          0.7281004190444946
+        ]
+      ],
+      "test_slope_zero_counts": [
+        165,
+        0
+      ],
+      "test_slope_zero_fractions": [
+        0.515625,
+        0.0
+      ],
+      "outside_training_range": [
+        215,
+        215
+      ],
+      "excess_tv_over_raw": 0.16857057696929528,
+      "with_zero_slope": {
+        "positions": 165,
+        "mean_excess_tv": 0.288490866422371,
+        "contribution_to_total_mean": 0.14875310299903505
+      },
+      "no_zero_slope": {
+        "positions": 155,
+        "mean_excess_tv": 0.04091349464827921,
+        "contribution_to_total_mean": 0.019817473970260242
+      },
+      "outside_training_range_without_underflow": {
+        "positions": 50,
+        "mean_excess_tv": 0.11764509502681904,
+        "contribution_to_total_mean": 0.018382046097940474
+      },
+      "inside_training_range_without_underflow": {
+        "positions": 105,
+        "mean_excess_tv": 0.004374637325165008,
+        "contribution_to_total_mean": 0.0014354278723197685
+      }
+    }
+  },
+  "kivi3/gsm8k": {
+    "n": 320,
+    "training_positions": 960,
+    "mean_tv": {
+      "Raw": 0.01886774523637732,
+      "Global-Temp": 0.018867503336025028,
+      "Cond-Temp": 0.018869078842127605,
+      "Global-Monotone": 0.018860130172327284,
+      "Cond-Monotone": 0.018886791190200408
+    },
+    "Cond-Temp": {
+      "preactivation_train_min": [
+        0.529495358467102
+      ],
+      "preactivation_train_max": [
+        0.6134393215179443
+      ],
+      "train_quantile_01_99": [
+        [
+          0.533755362033844
+        ],
+        [
+          0.5955588817596436
+        ]
+      ],
+      "test_slope_zero_counts": [
+        0
+      ],
+      "test_slope_zero_fractions": [
+        0.0
+      ],
+      "outside_training_range": [
+        1
+      ],
+      "excess_tv_over_raw": 1.3336057502844651e-06,
+      "with_zero_slope": {
+        "positions": 0,
+        "mean_excess_tv": null,
+        "contribution_to_total_mean": 0.0
+      },
+      "no_zero_slope": {
+        "positions": 320,
+        "mean_excess_tv": 1.3336057502844651e-06,
+        "contribution_to_total_mean": 1.3336057502844651e-06
+      },
+      "outside_training_range_without_underflow": {
+        "positions": 1,
+        "mean_excess_tv": 1.7741696514379296e-18,
+        "contribution_to_total_mean": 5.54428016074353e-21
+      },
+      "inside_training_range_without_underflow": {
+        "positions": 319,
+        "mean_excess_tv": 1.3377863325737523e-06,
+        "contribution_to_total_mean": 1.3336057502844594e-06
+      }
+    },
+    "Cond-Monotone": {
+      "preactivation_train_min": [
+        0.48514050245285034,
+        0.45897382497787476
+      ],
+      "preactivation_train_max": [
+        1.565856695175171,
+        0.572098433971405
+      ],
+      "train_quantile_01_99": [
+        [
+          0.4915492832660675,
+          0.47611722350120544
+        ],
+        [
+          1.3208494186401367,
+          0.5659023523330688
+        ]
+      ],
+      "test_slope_zero_counts": [
+        0,
+        0
+      ],
+      "test_slope_zero_fractions": [
+        0.0,
+        0.0
+      ],
+      "outside_training_range": [
+        1,
+        1
+      ],
+      "excess_tv_over_raw": 1.9045953823089086e-05,
+      "with_zero_slope": {
+        "positions": 0,
+        "mean_excess_tv": null,
+        "contribution_to_total_mean": 0.0
+      },
+      "no_zero_slope": {
+        "positions": 320,
+        "mean_excess_tv": 1.9045953823089086e-05,
+        "contribution_to_total_mean": 1.9045953823089086e-05
+      },
+      "outside_training_range_without_underflow": {
+        "positions": 1,
+        "mean_excess_tv": 1.2799578145276593e-17,
+        "contribution_to_total_mean": 3.9998681703989353e-20
+      },
+      "inside_training_range_without_underflow": {
+        "positions": 319,
+        "mean_excess_tv": 1.9105659007487443e-05,
+        "contribution_to_total_mean": 1.9045953823089045e-05
+      }
+    }
+  },
+  "kivi3/mbpp": {
+    "n": 320,
+    "training_positions": 960,
+    "mean_tv": {
+      "Raw": 0.022652289520581428,
+      "Global-Temp": 0.02265291296140533,
+      "Cond-Temp": 0.022645878868209835,
+      "Global-Monotone": 0.022674923181805078,
+      "Cond-Monotone": 0.022663434300763976
+    },
+    "Cond-Temp": {
+      "preactivation_train_min": [
+        0.5215731859207153
+      ],
+      "preactivation_train_max": [
+        0.8428717255592346
+      ],
+      "train_quantile_01_99": [
+        [
+          0.5314642786979675
+        ],
+        [
+          0.811029314994812
+        ]
+      ],
+      "test_slope_zero_counts": [
+        0
+      ],
+      "test_slope_zero_fractions": [
+        0.0
+      ],
+      "outside_training_range": [
+        1
+      ],
+      "excess_tv_over_raw": -6.410652371592684e-06,
+      "with_zero_slope": {
+        "positions": 0,
+        "mean_excess_tv": null,
+        "contribution_to_total_mean": 0.0
+      },
+      "no_zero_slope": {
+        "positions": 320,
+        "mean_excess_tv": -6.410652371592684e-06,
+        "contribution_to_total_mean": -6.410652371592684e-06
+      },
+      "outside_training_range_without_underflow": {
+        "positions": 1,
+        "mean_excess_tv": 2.6854614462903096e-16,
+        "contribution_to_total_mean": 8.392067019657218e-19
+      },
+      "inside_training_range_without_underflow": {
+        "positions": 319,
+        "mean_excess_tv": -6.430748460532693e-06,
+        "contribution_to_total_mean": -6.410652371593528e-06
+      }
+    },
+    "Cond-Monotone": {
+      "preactivation_train_min": [
+        0.5217728614807129,
+        0.0818011462688446
+      ],
+      "preactivation_train_max": [
+        0.60972660779953,
+        0.6103129386901855
+      ],
+      "train_quantile_01_99": [
+        [
+          0.530314028263092,
+          0.13581669330596924
+        ],
+        [
+          0.6024988889694214,
+          0.5989665985107422
+        ]
+      ],
+      "test_slope_zero_counts": [
+        0,
+        0
+      ],
+      "test_slope_zero_fractions": [
+        0.0,
+        0.0
+      ],
+      "outside_training_range": [
+        1,
+        1
+      ],
+      "excess_tv_over_raw": 1.1144780182547668e-05,
+      "with_zero_slope": {
+        "positions": 0,
+        "mean_excess_tv": null,
+        "contribution_to_total_mean": 0.0
+      },
+      "no_zero_slope": {
+        "positions": 320,
+        "mean_excess_tv": 1.1144780182547668e-05,
+        "contribution_to_total_mean": 1.1144780182547668e-05
+      },
+      "outside_training_range_without_underflow": {
+        "positions": 1,
+        "mean_excess_tv": 6.070361046386899e-13,
+        "contribution_to_total_mean": 1.896987826995906e-15
+      },
+      "inside_training_range_without_underflow": {
+        "positions": 319,
+        "mean_excess_tv": 1.1179716795637046e-05,
+        "contribution_to_total_mean": 1.114478018065068e-05
+      }
+    }
+  }
+}

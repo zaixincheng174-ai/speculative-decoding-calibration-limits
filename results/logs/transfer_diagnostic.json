@@ -1,0 +1,144 @@
+{
+  "qwen3_cross": {
+    "training_positions": 960,
+    "held_out_positions": 320,
+    "held_out_outside_training_range": {
+      "intercept": 0.0,
+      "entropy": 0.434375,
+      "max_probability": 0.1,
+      "top_score_gap": 0.0,
+      "top16_mass": 0.5625
+    },
+    "Cond-Temp": {
+      "train": [
+        {
+          "q05": 1.825147271156311,
+          "median": 1.9163918495178223,
+          "q95": 2.205523729324341,
+          "zero_fraction": 0.0
+        }
+      ],
+      "heldout_wikitext": [
+        {
+          "q05": 2.8432602903194493e-06,
+          "median": 0.7511225938796997,
+          "q95": 2.1417782306671143,
+          "zero_fraction": 0.0
+        }
+      ]
+    },
+    "Cond-Monotone": {
+      "train": [
+        {
+          "q05": 1.1555804014205933,
+          "median": 1.1968746185302734,
+          "q95": 1.797128438949585,
+          "zero_fraction": 0.0
+        },
+        {
+          "q05": 2.011444091796875,
+          "median": 3.1066040992736816,
+          "q95": 4.501454830169678,
+          "zero_fraction": 0.0
+        }
+      ],
+      "heldout_wikitext": [
+        {
+          "q05": 5.057270140856884e-12,
+          "median": 0.04096875339746475,
+          "q95": 1.3556898832321167,
+          "zero_fraction": 0.0
+        },
+        {
+          "q05": 2.7121710777282715,
+          "median": 36.28492736816406,
+          "q95": 214.82366943359375,
+          "zero_fraction": 0.0
+        }
+      ]
+    },
+    "heldout_shard_loss_replay_max_error": {
+      "Cond-Temp": {
+        "cpu_float32_max_abs_loss_error": 0.0001392960548400879,
+        "cpu_float64_normalization_max_abs_loss_error": 3.2322556087205356e-07,
+        "cpu_float32_softmax_max_mass_error": 0.0002976199602926499
+      },
+      "Cond-Monotone": {
+        "cpu_float32_max_abs_loss_error": 2.1696090698242188e-05,
+        "cpu_float64_normalization_max_abs_loss_error": 1.0805465378016521e-07,
+        "cpu_float32_softmax_max_mass_error": 6.518786666021015e-08
+      }
+    }
+  },
+  "kivi3": {
+    "training_positions": 960,
+    "held_out_positions": 320,
+    "held_out_outside_training_range": {
+      "intercept": 0.0,
+      "entropy": 0.340625,
+      "max_probability": 0.13125,
+      "top_score_gap": 0.0,
+      "top16_mass": 0.671875
+    },
+    "Cond-Temp": {
+      "train": [
+        {
+          "q05": 1.0003597736358643,
+          "median": 1.2214858531951904,
+          "q95": 1.8471331596374512,
+          "zero_fraction": 0.0
+        }
+      ],
+      "heldout_wikitext": [
+        {
+          "q05": 0.0,
+          "median": 0.03503723442554474,
+          "q95": 1.2814468145370483,
+          "zero_fraction": 0.134375
+        }
+      ]
+    },
+    "Cond-Monotone": {
+      "train": [
+        {
+          "q05": 0.9844931364059448,
+          "median": 1.0981910228729248,
+          "q95": 1.4428280591964722,
+          "zero_fraction": 0.0
+        },
+        {
+          "q05": 1.004866123199463,
+          "median": 1.023202896118164,
+          "q95": 1.0759167671203613,
+          "zero_fraction": 0.0
+        }
+      ],
+      "heldout_wikitext": [
+        {
+          "q05": 0.0,
+          "median": 0.0,
+          "q95": 1.1316485404968262,
+          "zero_fraction": 0.515625
+        },
+        {
+          "q05": 1.0198936462402344,
+          "median": 32.58155059814453,
+          "q95": 1560.2366943359375,
+          "zero_fraction": 0.0
+        }
+      ]
+    },
+    "heldout_shard_loss_replay_max_error": {
+      "Cond-Temp": {
+        "cpu_float32_max_abs_loss_error": 8.26120376586914e-05,
+        "cpu_float64_normalization_max_abs_loss_error": 3.1818488688273305e-07,
+        "cpu_float32_softmax_max_mass_error": 0.00015723770593467634
+      },
+      "Cond-Monotone": {
+        "cpu_float32_max_abs_loss_error": 1.5124678611755371e-05,
+        "cpu_float64_normalization_max_abs_loss_error": 1.4300901282626732e-07,
+        "cpu_float32_softmax_max_mass_error": 2.625567405267759e-06
+      }
+    }
+  }
+}

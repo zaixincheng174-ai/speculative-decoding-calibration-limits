@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the accompanying manuscript."
+type: software
+title: "Order-Preserving Calibration Limits, Exact Layer-Cake Projection, and Achievable Speculative Drafting"
+authors:
+  - family-names: Cheng
+    given-names: Zaixin
+    email: zche585@uwo.ca
+    affiliation: "Department of Computer Science, Western University"
+repository-code: "https://github.com/zaixincheng174-ai/speculative-decoding-calibration-limits"
+license: MIT
+date-released: "2026-12-06"
+keywords:
+  - speculative decoding
+  - calibration
+  - isotonic regression
+  - total variation distance
+  - certified computation
+  - large language models
+preferred-citation:
+  type: article
+  title: "Order-Preserving Calibration Limits, Exact Layer-Cake Projection, and Achievable Speculative Drafting"
+  authors:
+    - family-names: Cheng
+      given-names: Zaixin
+  year: 2026
+  journal: "IEEE Transactions on Pattern Analysis and Machine Intelligence (Submitted)"

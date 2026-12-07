@@ -1,0 +1,75 @@
+# Experimental configurations matching the accompanying IEEE TPAMI manuscript.
+models:
+  qwen3_cross:
+    draft: "Qwen/Qwen3-0.6B"
+    target: "Qwen/Qwen3-4B"
+    vocab_size: 151936
+    temperatures: [1.0, 0.6]
+  llama3_cross:
+    draft: "unsloth/Llama-3.2-1B-Instruct"
+    target: "unsloth/Llama-3.1-8B-Instruct"
+    vocab_size: 128256
+    temperatures: [1.0]
+  nf4:
+    draft: "Qwen/Qwen3-4B (4-bit NormalFloat, BF16 compute)"
+    target: "Qwen/Qwen3-4B (BF16)"
+    vocab_size: 151936
+    temperatures: [1.0]
+  kivi4:
+    draft: "Qwen/Qwen3-4B (KIVI 4-bit KV cache, group_size=32, residual=128)"
+    target: "Qwen/Qwen3-4B (BF16)"
+    vocab_size: 151936
+    prompt_padding_tokens: [1152, 1280]
+    temperatures: [1.0]
+  kivi3:
+    draft: "Qwen/Qwen3-4B (KIVI 3-bit KV cache, group_size=32, residual=128)"
+    target: "Qwen/Qwen3-4B (BF16)"
+    vocab_size: 151936
+    prompt_padding_tokens: [1152, 1280]
+    temperatures: [1.0]
+
+datasets:
+  domains: ["wikitext-2-raw-v1", "gsm8k (main)", "mbpp (sanitized)"]
+  prompts_per_domain:
+    train: 60
+    validation: 20
+    test: 40
+  positions_per_prompt: 8
+  evaluated_steps: [7, 15, 23, 31, 39, 47, 55, 63]
+
+calibration:
+  features: ["constant", "entropy", "top1_prob", "top2_logit_margin", "top16_prob_mass"]
+  effective_dof:
+    cond_temp: 5
+    cond_monotone: 10
+  knots: [1, 2, 4, 8]
+  l2_weights: [0.0, 1.0e-4, 1.0e-3, 1.0e-2]
+  optimizer: "AdamW (lr=0.035, 400 steps) + L-BFGS (<=30 steps, strong Wolfe), 3 restarts"
+  practical_margin_tv: 0.005
+  bootstrap_resamples: 10000
+  bootstrap_seed: 42
+
+certificates:
+  temperature_bracket_width: 1.0e-7
+  topk_nominal: [16, 64, 256, 1024]
+  lp_time_limit_seconds:
+    default: 60
+    tied_large_vocab: 30
+
+live_decoding:
+  pair: "qwen3_cross"
+  gamma: 5
+  new_tokens: 128
+  top_k: null
+  top_p: 1.0
+  prompts_per_domain: 64
+  timing_sweeps: 3
+  domains: ["wikitext", "gsm8k"]
+  temperatures: [1.0, 0.6]
+
+kernel_audit:
+  model: "Qwen/Qwen3-4B"
+  prompts_per_domain: 32
+  greedy_positions: 12
+  block_lengths: [1, 2, 3, 4, 5, 6]
+  rollbacks: ["clean", "discard_all", "retain_pending_plus_two"]

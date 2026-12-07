@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dylib
+*.dll
+.DS_Store
+figures_out/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/

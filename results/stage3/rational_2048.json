@@ -1,0 +1,21 @@
+{
+  "n": 2048,
+  "input": {
+    "indexing": "i = 0, ..., 2047",
+    "weight": "1 + i % 3",
+    "target_density": "((37*i + 23) % 97) / denominator",
+    "denominator": 196308,
+    "admissible_endpoint_after_i": "i % 7 == 0 or i == 2047"
+  },
+  "solver": "rational_exact_verify.solve_exact_rational",
+  "reproduce_from_exp_suite": "python rational_2048.py",
+  "arithmetic": "fractions.Fraction",
+  "P": "8275/32718",
+  "D": "8275/32718",
+  "exact_gap": "0",
+  "P_equals_D": true,
+  "weighted_primal_mass": "1",
+  "dual_multiplier": "1/2",
+  "sweeps": 29,
+  "cpp_abs_diff_from_float_P": 0.0
+}

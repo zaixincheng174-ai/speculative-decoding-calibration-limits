@@ -1,0 +1,37 @@
+{
+  "pilot": 256,
+  "stage_a": 96,
+  "shards": 10,
+  "topk_intervals": 1408,
+  "target": "real softmax of stored logits, covering decimal and binary64 serving temperature",
+  "rows": "rows/validated.jsonl",
+  "invalid_zero_temp_witnesses": 0,
+  "topk_inversions": 0,
+  "topk_containment_failures": 0,
+  "archived_float_floor_outside_topk_bounds": 0,
+  "direct_boxes_disjoint_from_topk_before_intersection": 0,
+  "direct_floor_boxes_not_nested_before_intersection": 31,
+  "max_temp_bracket_width": 9.949957169297363e-08,
+  "max_primal_dual_gap": 3.1884152436323365e-13,
+  "validated_profiles": 3168,
+  "max_all_profile_gap": 1.243611923238807e-12,
+  "max_tie_err": 0,
+  "max_mono_err": 0,
+  "archived_full_floor_outside_direct_enclosure": 5,
+  "max_archived_floor_distance": 2.220446049250313e-16,
+  "max_archived_temp_ub_difference": 7.932629843276917e-08,
+  "archived_zero_upper_endpoints": 0,
+  "round2_sharp_tail_replay": {
+    "admissible_tail_endpoints": [
+      false,
+      true
+    ],
+    "records_recomputed": 352,
+    "binary64_upper_endpoints_identical": 1408,
+    "upper_endpoint_comparison": "bitwise, keyed by record ID and nominal K",
+    "exact_mixed_tail_equalities": 1408,
+    "mixed_tail_weight": "2^-100",
+    "feasibility_violations": 0,
+    "fast_path_singleton_and_two_bin_checks": "passed"
+  }
+}
